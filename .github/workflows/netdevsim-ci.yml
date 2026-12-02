@@ -19,4 +19,4 @@ on:
 
 jobs:
   netdevsim-ci:
-    uses: k8snetworkplumbingwg/ptp-operator/.github/workflows/netdevsim-ci.yml@main
+    uses: ferikov/ptp-operator/.github/workflows/netdevsim-ci.yml@ci/netdevsim-bus0-diagnostics
